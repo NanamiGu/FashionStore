@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+  <rect width="600" height="420" rx="28" fill="#0B0D12" />
+  <rect x="80" y="70" width="440" height="280" rx="20" fill="#ffffff" fill-opacity="0.08" />
+  <text x="110" y="150" fill="#ffffff" font-family="Segoe UI" font-size="26">
+    Material selection
+  </text>
+</svg>
